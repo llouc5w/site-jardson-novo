@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estúdios Jardson Souza | Fotografia em Belém e Guarabira - PB</title>
+    <meta name="description" content="Ensaios, eventos e fotografia conceitual com Jardson Souza. Unidades em Belém-PB e Guarabira-PB. Agende seu ensaio de família, casal, gestante ou bebê.">
+
+    <!-- Open Graph (compartilhamento em redes sociais) -->
+    <meta property="og:title" content="Estúdios Jardson Souza | Fotografia">
+    <meta property="og:description" content="Capturando momentos únicos em Belém-PB e Guarabira-PB.">
+    <meta property="og:image" content="img/img1.jpeg">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
+    <!-- CSS do Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts: título elegante + texto legível -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Seu CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Navegação Bootstrap -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+          <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#inicio">Estúdios Jardson Souza</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#inicio">Início</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#portfolio">Portfólio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#cenarios">Cenários</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#servicos">Serviços</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contato">Contatos</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Agendamentos
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#agendamento-belem">Un. Belém-PB</a></li>
+                    <li><a class="dropdown-item" href="#agendamento-guarabira">Un. Guarabira-PB</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section id="inicio" class="hero text-center py-5 bg-dark text-white">
+        <span class="hero-eyebrow">Ensaios · Eventos · Fotografia conceitual</span>
+        <h2>Capturando momentos únicos</h2>
+        <p>Famílias, casais, gestantes, bebês e eventos especiais em Belém-PB e Guarabira-PB.</p>
+        <div class="hero-actions">
+            <a href="#agendamento-belem" class="btn btn-primary">Agendar ensaio</a>
+            <a href="#portfolio" class="btn btn-outline-gold">Ver portfólio</a>
+        </div>
+    </section>
+
+    <main>
+        <!-- Galeria de Portfólio -->
+        <div class="container my-5">
+        <section id="portfolio">
+            <span class="section-eyebrow">Trabalhos recentes</span>
+            <h2 class="mb-4">Portfólio</h2>
+            <div class="galeria row g-4">
+                <article class="foto-item col-md-4">
+                    <a href="pages/FamiliaServices.html" class="text-decoration-none d-block">
+                        <img src="img/img1.jpeg" class="img-fluid rounded" alt="Ensaio de família ao ar livre" loading="lazy">
+                        <p class="foto-legenda">Ensaio de família</p>
+                    </a>
+                </article>
+                <article class="foto-item col-md-4">
+                    <a href="pages/EventosServices.html" class="text-decoration-none d-block">
+                        <img src="img/img2.jpeg" class="img-fluid rounded" alt="Cobertura fotográfica de evento" loading="lazy">
+                        <p class="foto-legenda">Cobertura de eventos</p>
+                    </a>
+                </article>
+                <article class="foto-item col-md-4">
+                    <a href="pages/ExternoServices.html" class="text-decoration-none d-block">
+                        <img src="img/img3.jpeg" class="img-fluid rounded" alt="Ensaio fotográfico externo" loading="lazy">
+                        <p class="foto-legenda">Ensaio externo</p>
+                    </a>
+                </article>
+            </div>
+        </section>
+        </div>
+
+        <!-- Serviços -->
+        <section id="servicos" class="py-5">
+            <div class="container">
+                <span class="section-eyebrow">O que oferecemos</span>
+                <h2 class="mb-4">Serviços</h2>
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <a href="pages/FamiliaServices.html" class="text-decoration-none d-block h-100">
+                            <div class="servico-card">
+                                <i class="bi bi-people-fill"></i>
+                                <h3>Família</h3>
+                                <p>Ensaios que registram os laços e a rotina de quem você ama.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <a href="pages/CasaisServices.html" class="text-decoration-none d-block h-100">
+                            <div class="servico-card">
+                                <i class="bi bi-heart-fill"></i>
+                                <h3>Casais</h3>
+                                <p>Noivado, casamento e ensaios que contam histórias de amor.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <a href="pages/GestantesServices.html" class="text-decoration-none d-block h-100">
+                            <div class="servico-card">
+                                <i class="bi bi-flower1"></i>
+                                <h3>Gestantes</h3>
+                                <p>Ensaios delicados para eternizar a espera do seu bebê.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <a href="pages/EventosServices.html" class="text-decoration-none d-block h-100">
+                            <div class="servico-card">
+                                <i class="bi bi-camera-reels-fill"></i>
+                                <h3>Eventos</h3>
+                                <p>Cobertura completa de aniversários, formaturas e festas.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cenários Disponíveis -->
+        <section id="cenarios" class="cenarios-section py-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-3">
+                    <div>
+                        <span class="section-eyebrow">Onde fotografar</span>
+                        <h2 class="mb-2">Cenários Disponíveis</h2>
+                        <p class="section-sub">Escolha o cenário que mais combina com a história que você quer contar. Todos disponíveis nas unidades de Belém e Guarabira.</p>
+                    </div>
+                    <a href="pages/Cenarios.html" class="btn btn-outline-gold btn-sm flex-shrink-0">Ver mais</a>
+                </div>
+
+                <div class="row g-4 mt-2">
+                    <div class="col-md-4">
+                        <div class="cenario-card">
+                            <img src="img/cenario-estudio.jpeg" alt="Cenário de estúdio com fundo neutro" loading="lazy">
+                            <div class="cenario-info">
+                                <h3>Estúdio Clássico</h3>
+                                <p>Fundo neutro e iluminação controlada, ideal para retratos e newborn.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="cenario-card">
+                            <img src="img/cenario-externo.jpeg" alt="Cenário externo natural com vegetação" loading="lazy">
+                            <div class="cenario-info">
+                                <h3>Externo Natural</h3>
+                                <p>Luz natural em jardins e áreas verdes, perfeito para famílias e casais.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="cenario-card">
+                            <img src="img/cenario-urbano.jpeg" alt="Cenário urbano com arquitetura da cidade" loading="lazy">
+                            <div class="cenario-info">
+                                <h3>Urbano</h3>
+                                <p>Ruas e arquitetura do centro histórico, para ensaios com personalidade.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Sobre o Fotógrafo -->
+        <div class="container">
+        <section id="sobre" class="my-5">
+            <span class="section-eyebrow">Quem faz</span>
+            <h2>Sobre Mim</h2>
+            <div class="sobre-conteudo">
+                <img src="img/jardson.jpeg" alt="Jardson Souza, fotógrafo" class="sobre-foto">
+                <p>Olá! Sou Jardson Emannuel, sou fotógrafo, empreendedor e fundador do Estúdio Jardson Souza, movido pela paixão de registrar sentimentos e histórias de vida. Dedico meu trabalho a famílias, casais, gestantes, bebês e eventos especiais, unindo técnica, sensibilidade e criatividade a cada ensaio. Busco sempre inovar e investir em tecnologia para tornar a fotografia uma experiência cada vez mais acessível e única, com orgulho da trajetória que construí com dedicação e amor para cumprir minha missão de transformar momentos em memórias eternas.</p>
+            </div>
+        </section>
+        </div>
+
+         <!-- Agendamentos por Unidade -->
+        <section id="agendamentos" class="agendamento-section py-5">
+            <div class="container">
+                <span class="section-eyebrow">Marque seu horário</span>
+                <h2 class="mb-2">Agendamentos</h2>
+                <p class="section-sub">Escolha a unidade mais próxima de você e fale direto pelo WhatsApp ou agende pelo calendário.</p>
+
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6" id="agendamento-belem">
+                        <div class="unidade-card">
+                            <h3><i class="bi bi-geo-alt-fill"></i> Unidade Belém - PB</h3>
+                            <p>R. Solón de Lucena, 321 - Centro<br>Ao lado da Caixa D´Água</p>
+                            <a href="https://wa.me/558391596566?text=Ol%C3%A1!%20Quero%20agendar%20um%20ensaio%20na%20unidade%20de%20Bel%C3%A9m-PB."
+                               target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 mb-2">
+                                <i class="bi bi-whatsapp"></i> Agendar em Belém
+                            </a>
+                            <a href="https://calendar.app.google/knJNqQS5tQ861Abh6"
+                               target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold w-100">
+                                <i class="bi bi-calendar-check"></i> Agendar pelo Calendário
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6" id="agendamento-guarabira">
+                        <div class="unidade-card">
+                            <h3><i class="bi bi-geo-alt-fill"></i> Unidade Guarabira - PB</h3>
+                            <p>Rua Dr. João Benevides, nº 11 - Sala 04<br>Bairro Novo, Guarabira - PB</p>
+                            <a href="https://wa.me/558391596566?text=Ol%C3%A1!%20Quero%20agendar%20um%20ensaio%20na%20unidade%20de%20Guarabira-PB."
+                               target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 mb-2">
+                                <i class="bi bi-whatsapp"></i> Agendar em Guarabira
+                            </a>
+                            <a href="https://calendar.app.google/8JurN1N6v8WQZgvt6"
+                               target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold w-100">
+                                <i class="bi bi-calendar-check"></i> Agendar pelo Calendário
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="contato-section py-5">
+            <div class="container">
+                <span class="section-eyebrow">Fale com a gente</span>
+                <h2 class="mb-4">Contatos</h2>
+                <div class="row g-5 align-items-start">
+                    <div class="col-md-6">
+                        <form id="form-contato" novalidate>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label">Nome</label>
+                                <input type="text" class="form-control" id="nome" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label">Telefone / WhatsApp</label>
+                                <input type="tel" class="form-control" id="telefone" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="unidade" class="form-label">Unidade de interesse</label>
+                                <select class="form-select" id="unidade">
+                                    <option value="Belém-PB">Belém - PB</option>
+                                    <option value="Guarabira-PB">Guarabira - PB</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label">Mensagem</label>
+                                <textarea class="form-control" id="mensagem" rows="4" placeholder="Conte um pouco sobre o ensaio que você quer" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Enviar via WhatsApp</button>
+                        </form>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="contato-info">
+                            <h3>Outros canais</h3>
+                            <a href="https://wa.me/558391596566" target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 mb-3">
+                                <i class="bi bi-whatsapp"></i> Falar no WhatsApp
+                            </a>
+                            <a href="https://www.instagram.com/jardsonemanuel/" target="_blank" rel="noopener noreferrer" class="btn btn-danger w-100 mb-3">
+                                <i class="bi bi-instagram"></i> Ver Instagram
+                            </a>
+                            <p class="text-muted small mt-3">Atendimentos nas segundas, quartas e sextas somente na Unidade de Belém. </p>
+                            <p class="text-muted small mt-3">Atendimentos na terças e quintas somente na Unidade de Guarabira-PB. </p>
+                            <p class="text-muted small mt-3">Respostas em até 24 horas. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé Completo Integrado -->
+    <footer class="footer-estudio bg-dark text-white py-5">
+        <div class="container">
+            <div class="row gy-4 justify-content-between">
+                <!-- Coluna Sobre e Redes -->
+                <div class="col-md-5 col-lg-5">
+                    <h3 class="mb-3 fs-4">Estúdios Jardson Souza</h3>
+                    <p class="small">Especialistas em eternizar seus melhores momentos. Qualidade e sensibilidade fotográfica garantidas.</p>
+                    <div class="social-links fs-4">
+                        <a href="https://www.instagram.com/jardsonemanuel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-white me-3">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/558391596566" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="text-white me-3">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna Nossas Unidades -->
+                <div class="col-md-5 col-lg-5">
+                    <h4 class="mb-3 fs-5">Nossas Unidades</h4>
+
+                    <!-- Unidade Belém - PB -->
+                    <div class="mb-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Solon+de+Lucena+321+Belem+PB+58255-000" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none d-block">
+                            <strong class="d-block text-primary"><i class="bi bi-geo-alt-fill me-1"></i>Unidade Belém - PB</strong>
+                            <p class="mb-0 small">R. Solón de Lucena, 321 - Centro</p>
+                            <p class="small text-muted mb-0">Ao lado da clínica São Lucas</p>
+                        </a>
+                    </div>
+
+                    <!-- Unidade Guarabira - PB -->
+                    <div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Dr+Joao+Benevides+11+sala+04+Bairro+Novo+Guarabira+PB" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none d-block">
+                            <strong class="d-block text-primary"><i class="bi bi-geo-alt-fill me-1"></i>Unidade Guarabira - PB</strong>
+                            <p class="mb-0 small">Rua Dr. João Benevides, nº 11 - Sala 04</p>
+                            <p class="small text-muted mb-0">Bairro Novo, Guarabira - PB</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4 border-secondary">
+
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 small">&copy; 2026 Estúdios Jardson Souza. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 small">
+                        <a href="#" class="text-white me-3 text-decoration-none">Política de Privacidade</a>
+                        <a href="#" class="text-white text-decoration-none">Termos de Uso</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante de WhatsApp -->
+    <a href="https://wa.me/558391596566" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- JS do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
